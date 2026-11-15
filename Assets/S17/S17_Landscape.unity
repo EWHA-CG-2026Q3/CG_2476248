@@ -93,7 +93,7 @@ LightmapSettings:
     m_ExportTrainingData: 0
     m_TrainingDataDestination: TrainingData
     m_LightProbeSampleCountMultiplier: 4
-  m_LightingDataAsset: {fileID: 112000000, guid: 70cb14a2cdaa98e429fd297df5323793, type: 2}
+  m_LightingDataAsset: {fileID: 112000000, guid: 37ca6e2432f712448997769884b574be, type: 2}
   m_LightingSettings: {fileID: 4890085278179872738, guid: 27a0abfb126ae5446a90b76874788611, type: 2}
 --- !u!196 &4
 NavMeshSettings:
@@ -229,7 +229,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 051afeafa14e9d34b93643a1038a3f71, type: 2}
+  - {fileID: 2100000, guid: d4648a837c5277c43aa63497246fb6c2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -6854,7 +6854,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 051afeafa14e9d34b93643a1038a3f71, type: 2}
+  - {fileID: 2100000, guid: d4648a837c5277c43aa63497246fb6c2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -18001,7 +18001,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 051afeafa14e9d34b93643a1038a3f71, type: 2}
+  - {fileID: 2100000, guid: d4648a837c5277c43aa63497246fb6c2, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
