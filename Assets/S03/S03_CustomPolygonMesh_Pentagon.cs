@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[ExecuteAlways]
 public class S03_CustomPolygonMesh_Pentagon : MonoBehaviour
 {
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -27,7 +28,9 @@ public class S03_CustomPolygonMesh_Pentagon : MonoBehaviour
         mesh.RecalculateNormals();
 
         GetComponent<MeshFilter>().mesh = mesh;
-        GetComponent<MeshRenderer>().sharedMaterial = new Material(Shader.Find("Universal Render Pipeline/Lit"));
+        MeshRenderer mr = GetComponent<MeshRenderer>();
+        if (mr.sharedMaterial == null)   // Inspector에 재질이 없을 때만
+            mr.sharedMaterial = new Material(Shader.Find("Universal Render Pipeline/Lit"));
     }
 
     

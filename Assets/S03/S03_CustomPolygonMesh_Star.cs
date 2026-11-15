@@ -1,5 +1,6 @@
 using UnityEngine;
 
+[ExecuteAlways]
 [RequireComponent(typeof(MeshFilter), typeof(MeshRenderer))]
 public class S03_CustomPolygonMesh_Star : MonoBehaviour
 {
@@ -42,7 +43,10 @@ public class S03_CustomPolygonMesh_Star : MonoBehaviour
         mesh.RecalculateNormals();
 
         GetComponent<MeshFilter>().mesh = mesh;
-        GetComponent<MeshRenderer>().sharedMaterial = new Material(Shader.Find("Universal Render Pipeline/Lit"));
+        //GetComponent<MeshRenderer>().sharedMaterial = new Material(Shader.Find("Universal Render Pipeline/Lit"));
+        MeshRenderer mr = GetComponent<MeshRenderer>();
+        if (mr.sharedMaterial == null)   // Inspector에 재질이 없을 때만
+            mr.material = new Material(Shader.Find("Universal Render Pipeline/Lit"));
     }
 
     
