@@ -13,38 +13,20 @@ public static class Final_CameraPathBuilder
     static void Build()
     {
         // (카메라 위치, 바라볼 점, 보여 주는 항목) — 약 15초 간격
+        // 카메라 위치 (약 12초 간격). 바라볼 점은 Final_CameraPathPlayer의 DefaultLooks
         Vector3[] knots = {
-            new Vector3(-3f, 1.6f, -30f),   // 멀리 물 위: 별 하늘, 수면 반사, 전체 모습
-            new Vector3(-13f, 0.4f, -17f),  // 물 가까이: 연잎 곡면
-            new Vector3(-9.5f, 0.6f, -9f),  // 석단 모서리: 코드 메시 석단, 물때 데칼
-            new Vector3(-1.3f, 1.4f, -12f), // 계단 정면: ProBuilder 석등
-            new Vector3(-1.3f, 2.0f, -7.6f),// 계단 위로: 정자 나무 셰이더
-            new Vector3(4.5f, 2.6f, -3f),   // 정자 옆: 풍등(반복문 메시, 한지 셰이더, 계층 변환)
-            new Vector3(8f, 2.2f, 6f),      // 정자 뒤로 돌기: 풍등과 정자
-            new Vector3(3f, 1.5f, 15f),     // 물 위: 북두칠성과 은하수(GL)
-            new Vector3(-10f, 4f, 16f),     // 마무리: 높이 올라 전체 장면
-        };
-        Vector3[] looks = {
-            new Vector3(-0.5f, 2.5f, 0f),
-            new Vector3(-6f, -0.7f, -12f),
-            new Vector3(-5f, -0.3f, -5f),
-            new Vector3(-1.3f, 1.2f, -6.9f),
-            new Vector3(-0.5f, 2.0f, -1f),
-            new Vector3(0f, 6f, 0f),
-            new Vector3(0f, 4f, 0f),
-            new Vector3(20f, 16f, 21f),
-            new Vector3(0f, 3f, 0f),
-        };
-        string[] notes = {
-            "별 하늘(GL), 수면 반사, 전체",
-            "연잎 곡면 메시",
-            "석단 코드 메시, 물때 데칼",
-            "ProBuilder 석등",
-            "정자 나무 셰이더(조명 2)",
-            "풍등 반복문 메시, 한지 셰이더(조명 1), 계층 변환",
-            "풍등과 정자",
-            "북두칠성, 은하수",
-            "전체 장면 마무리",
+            new Vector3(-3f, 1.6f, -30f),   // 멀리 물 위: 별 하늘(GL), 수면 반사, 전체
+            new Vector3(-13f, 0.4f, -17f),   // 연잎 곡면 메시
+            new Vector3(-9.5f, 0.6f, -9f),   // 석단 코드 메시, 물때 데칼
+            new Vector3(-1.3f, 1.4f, -12f),   // 계단 앞 석등
+            new Vector3(0.3f, 2.3f, -6.8f),   // 소원 거치대, 풍등 날리기
+            new Vector3(-1.3f, 2.3f, -3.0f),   // 정자 입구
+            new Vector3(-1.3f, 2.2f, 1.2f),   // 정자 안: 래스터화 소원 그림, 소원 쓰는 테이블, 나무 셰이더(조명 2)
+            new Vector3(-0.5f, 2.4f, -3.2f),   // 정자에서 나오며 우물 쪽으로
+            new Vector3(3.5f, 2.2f, -7.5f),   // ProBuilder 우물
+            new Vector3(8f, 3f, 4f),   // 하늘 풍등: 반복문 메시, 한지 셰이더(조명 1)
+            new Vector3(3f, 1.5f, 15f),   // 북두칠성, 은하수
+            new Vector3(-10f, 5f, 16f),   // 전체 장면 마무리
         };
 
         GameObject old = GameObject.Find("Final_CameraPath");
@@ -68,4 +50,4 @@ public static class Final_CameraPathBuilder
         EditorSceneManager.MarkSceneDirty(go.scene);
     }
 }
-                                                        
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         
