@@ -43,6 +43,7 @@ public class Final_WishLaunch : MonoBehaviour
     Mesh tabletMesh;
     float timer, nextAuto;
     MaterialPropertyBlock mpb;
+    bool labeled;
     Vector3 templateScale;       // 하늘 풍등이 커지고 작아져도 처음 크기를 기준으로 씀
 
     void Start()
@@ -100,6 +101,7 @@ public class Final_WishLaunch : MonoBehaviour
         w.ground = rack.TransformPoint(launchOffset);
         w.baseScale = templateScale * lanternScale;
         w.lights = l.GetComponentsInChildren<Light>();
+        foreach (Light lg in w.lights) lg.shadows = LightShadows.None;   // 깜빡임 방지 (그림자 아틀라스)
         w.lightBase = new float[w.lights.Length];
         for (int i = 0; i < w.lights.Length; i++) w.lightBase[i] = w.lights[i].intensity;
         var papers = new List<Renderer>(); var gb = new List<Color>(); var gt = new List<Color>();
@@ -112,6 +114,14 @@ public class Final_WishLaunch : MonoBehaviour
         w.flames = flames.ToArray();
         l.position = w.ground;
         l.rotation = Quaternion.Euler(0, Random.Range(0f, 360f), 0);
+        // 이름표 (L 키): 접힌 풍등이 처음 놓였을 때 하나에만
+        if (!labeled)
+        {
+            labeled = true;
+            Final_LabelUtil.Add(l.gameObject, "[중간] ① 반복문 메시: 둥근 풍등", new Vector3(0, 1.3f, 0));
+            Final_LabelUtil.Add(l.gameObject, "[기말] ⑤ 조명 1: 아래가 밝은 한지 풍등 셰이더", new Vector3(0, 1.75f, 0));
+            Final_LabelUtil.Add(l.gameObject, "[중간] ④ 변환: 풍등 상승·회전, 소원패 매달기(부모-자식)", new Vector3(0, 2.2f, 0));
+        }
         SetLit(w, 0f);
         SetShape(w, 0f, grow);
         waiting = w;
