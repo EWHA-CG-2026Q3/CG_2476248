@@ -15,9 +15,9 @@ public class Final_LotusLeafSurface : MonoBehaviour
     [Range(2, 32)] public int rings = 12;       // 가운데 → 가장자리 칸 수
     public float radius = 0.6f;                 // 연잎 반지름
     public Vector2 p1 = new Vector2(0.4f, -0.015f); // 베지어 가운데 제어점 (반지름 비율, 높이): 음수면 가운데가 오목
-    public float edgeLift = 0.02f;              // 가장자리(P2) 높이
+    public float edgeLift = 0.008f;             // 가장자리(P2) 높이
     [Range(0, 60)] public float notchAngle = 6f;    // 갈라진 틈 각도 (도)
-    public float rippleHeight = 0.006f;         // 가장자리 물결 높이
+    public float rippleHeight = 0.004f;         // 가장자리 물결 높이
     public int waves = 5;                       // 둘레를 따라 물결 개수
     public float waveSpeed = 0.6f;              // 물결이 움직이는 속도
     public Color leafColor = Color.white;           // 텍스처에 곱해지는 색 (잎마다 조금씩 다르게)
@@ -43,6 +43,8 @@ public class Final_LotusLeafSurface : MonoBehaviour
             m.SetColor("_BaseColor", tint);
             m.SetFloat("_Smoothness", 0.6f);    // 젖은 잎처럼 풍등 빛을 반사
             m.SetFloat("_Cull", 0f);            // 0 = 양면
+            m.SetFloat("_SpecularHighlights", 0f);   // 달빛이 잎에 하얗게 반짝이지 않도록
+            m.EnableKeyword("_SPECULARHIGHLIGHTS_OFF");
             m.EnableKeyword("_EMISSION");       // 밤에도 잎 모양이 보이도록 아주 약한 자체 발광
             m.SetTexture("_EmissionMap", leafTex);
             m.SetColor("_EmissionColor", tint * glow);
