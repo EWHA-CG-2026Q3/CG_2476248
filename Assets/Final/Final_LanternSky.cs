@@ -20,7 +20,9 @@ public class Final_LanternSky : MonoBehaviour
     public float fadeBand = 6f;                     // 맨 위 이 구간에서 점점 작아짐
     public Vector2 riseSpeed = new Vector2(0.3f, 0.6f);
 
-    class L { public Transform t; public Vector3 basePos; public float speed, phase, spin; public bool passed; }
+    public float lightMaxY = 12f;                   // 이보다 높은 풍등은 빛(Point Light)을 끔 (멀어서 주변을 비추지 못하고, 빛이 너무 많으면 깜빡임)
+
+    class L { public Transform t; public Vector3 basePos; public float speed, phase, spin; public bool passed; public Light[] lights; }
     readonly List<L> list = new List<L>();
     readonly Stack<Transform> pool = new Stack<Transform>();   // 다 올라간 풍등을 꺼 두었다가 다시 씀
     Transform template;
@@ -40,7 +42,7 @@ public class Final_LanternSky : MonoBehaviour
         {
             MonoBehaviour old = k.GetComponent("Mid_LanternFloat") as MonoBehaviour;
             if (old != null) old.enabled = false;
-            L l = new L { t = k };
+            L l = new L { t = k, lights = Prepare(k) };
             Place(l, Random.Range(spawnY, topY - fadeBand));   // 처음에는 높이를 고루 흩음
             list.Add(l);
         }
@@ -56,6 +58,14 @@ public class Final_LanternSky : MonoBehaviour
         if (old != null) old.enabled = false;
         n.localScale = scale;
         return n;
+    }
+
+    // 풍등 빛은 그림자를 끔: 움직이는 그림자 빛이 많으면 그림자 아틀라스가 매 프레임 줄었다 늘었다 하며 깜빡임
+    static Light[] Prepare(Transform t)
+    {
+        Light[] ls = t.GetComponentsInChildren<Light>(true);
+        foreach (Light lg in ls) lg.shadows = LightShadows.None;
+        return ls;
     }
 
     void Place(L l, float y)
@@ -83,8 +93,10 @@ public class Final_LanternSky : MonoBehaviour
             if (!l.passed && l.basePos.y > nextY)
             {
                 l.passed = true;
-                L n = new L { t = Clone() };
+                Transform nt = Clone();
+                L n = new L { t = nt, lights = Prepare(nt) };
                 Place(n, spawnY);
+                n.t.position = n.basePos;   // 같은 프레임에 바로 제자리로 (안 하면 복제 원본 자리에 한 프레임 보였다가 사라짐 = 깜빡임)
                 list.Add(n);
             }
             // 아주 높이 올라가면 사라짐
@@ -99,6 +111,8 @@ public class Final_LanternSky : MonoBehaviour
             // 맨 위 구간에서만 점점 작아지며 멀어짐 (나타날 때는 처음부터 제 크기)
             float fade = Mathf.SmoothStep(0f, 1f, (topY - l.basePos.y) / fadeBand);
             l.t.localScale = scale * fade;
+            bool on = l.basePos.y < lightMaxY;
+            foreach (Light lg in l.lights) if (lg != null && lg.enabled != on) lg.enabled = on;
         }
     }
 }
