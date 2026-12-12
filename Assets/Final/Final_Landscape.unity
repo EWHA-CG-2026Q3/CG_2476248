@@ -130,8 +130,8 @@ GameObject:
   - component: {fileID: 18049186}
   - component: {fileID: 18049190}
   - component: {fileID: 18049189}
-  - component: {fileID: 18049188}
   - component: {fileID: 18049187}
+  - component: {fileID: 18049191}
   m_Layer: 0
   m_Name: Lantern (6)
   m_TagString: Untagged
@@ -172,22 +172,6 @@ MonoBehaviour:
   spinSpeed: -12
   swayAmount: -0.25
   maxRise: 3
---- !u!114 &18049188
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 18049185}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &18049189
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -213,7 +197,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -245,6 +229,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 18049185}
   m_Mesh: {fileID: 0}
+--- !u!114 &18049191
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 18049185}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &26407962
 GameObject:
   m_ObjectHideFlags: 0
@@ -550,8 +552,8 @@ GameObject:
   - component: {fileID: 113192801}
   - component: {fileID: 113192805}
   - component: {fileID: 113192804}
-  - component: {fileID: 113192803}
   - component: {fileID: 113192802}
+  - component: {fileID: 113192806}
   m_Layer: 0
   m_Name: Lantern (5)
   m_TagString: Untagged
@@ -592,22 +594,6 @@ MonoBehaviour:
   spinSpeed: 10
   swayAmount: 0.2
   maxRise: 3
---- !u!114 &113192803
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 113192800}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &113192804
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -633,7 +619,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -665,6 +651,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 113192800}
   m_Mesh: {fileID: 0}
+--- !u!114 &113192806
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 113192800}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &131280420
 GameObject:
   m_ObjectHideFlags: 0
@@ -813,8 +817,8 @@ GameObject:
   - component: {fileID: 137924785}
   - component: {fileID: 137924789}
   - component: {fileID: 137924788}
-  - component: {fileID: 137924787}
   - component: {fileID: 137924786}
+  - component: {fileID: 137924790}
   m_Layer: 0
   m_Name: Lantern (1)
   m_TagString: Untagged
@@ -855,22 +859,6 @@ MonoBehaviour:
   spinSpeed: 12
   swayAmount: 0.2
   maxRise: 3
---- !u!114 &137924787
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 137924784}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &137924788
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -896,7 +884,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -928,6 +916,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 137924784}
   m_Mesh: {fileID: 0}
+--- !u!114 &137924790
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 137924784}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &140145603
 GameObject:
   m_ObjectHideFlags: 0
@@ -1182,184 +1188,6 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 172168333}
   m_Mesh: {fileID: 775930933}
---- !u!43 &194777722
-Mesh:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_Name: 
-  serializedVersion: 12
-  m_SubMeshes:
-  - serializedVersion: 2
-    firstByte: 0
-    indexCount: 9
-    topology: 0
-    baseVertex: 0
-    firstVertex: 0
-    vertexCount: 5
-    localAABB:
-      m_Center: {x: 0, y: 0, z: 0}
-      m_Extent: {x: 2, y: 2, z: 0}
-  m_Shapes:
-    vertices: []
-    shapes: []
-    channels: []
-    fullWeights: []
-  m_BindPose: []
-  m_BoneNameHashes: 
-  m_RootBoneNameHash: 0
-  m_BonesAABB: []
-  m_VariableBoneCountWeights:
-    m_Data: 
-  m_MeshCompression: 0
-  m_IsReadable: 1
-  m_KeepVertices: 1
-  m_KeepIndices: 1
-  m_IndexFormat: 0
-  m_IndexBuffer: 000001000200000002000300000003000400
-  m_VertexData:
-    serializedVersion: 3
-    m_VertexCount: 5
-    m_Channels:
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 3
-    - stream: 0
-      offset: 12
-      format: 0
-      dimension: 3
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    - stream: 0
-      offset: 0
-      format: 0
-      dimension: 0
-    m_DataSize: 120
-    _typelessdata: 000000c000000000000000000000000000000000000080bf0000000000000040000000000000000000000000000080bf0000004000000000000000000000000000000000000080bf0000803f000000c0000000000000000000000000000080bf000080bf000000c0000000000000000000000000000080bf
-  m_CompressedMesh:
-    m_Vertices:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UV:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Normals:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Tangents:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Weights:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_NormalSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_TangentSigns:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_FloatColors:
-      m_NumItems: 0
-      m_Range: 0
-      m_Start: 0
-      m_Data: 
-      m_BitSize: 0
-    m_BoneIndices:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_Triangles:
-      m_NumItems: 0
-      m_Data: 
-      m_BitSize: 0
-    m_UVInfo: 0
-  m_LocalAABB:
-    m_Center: {x: 0, y: 0, z: 0}
-    m_Extent: {x: 2, y: 2, z: 0}
-  m_MeshUsageFlags: 0
-  m_CookingOptions: 30
-  m_BakedConvexCollisionMesh: 
-  m_BakedTriangleCollisionMesh: 
-  'm_MeshMetrics[0]': 1
-  'm_MeshMetrics[1]': 1
-  m_MeshOptimizationFlags: 1
-  m_StreamData:
-    serializedVersion: 2
-    offset: 0
-    size: 0
-    path: 
-  m_MeshLodInfo:
-    serializedVersion: 2
-    m_LodSelectionCurve:
-      serializedVersion: 1
-      m_LodSlope: 0
-      m_LodBias: 0
-    m_NumLevels: 1
-    m_SubMeshes:
-    - serializedVersion: 2
-      m_Levels:
-      - serializedVersion: 1
-        m_IndexStart: 0
-        m_IndexCount: 0
 --- !u!43 &204077741
 Mesh:
   m_ObjectHideFlags: 0
@@ -3152,6 +2980,184 @@ Transform:
   - {fileID: 2003871992}
   m_Father: {fileID: 2020774528}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!43 &531949134
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  serializedVersion: 12
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 9
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 5
+    localAABB:
+      m_Center: {x: 0, y: 0, z: 0}
+      m_Extent: {x: 2, y: 2, z: 0}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 000001000200000002000300000003000400
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 5
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 120
+    _typelessdata: 000000c000000000000000000000000000000000000080bf0000000000000040000000000000000000000000000080bf0000004000000000000000000000000000000000000080bf0000803f000000c0000000000000000000000000000080bf000080bf000000c0000000000000000000000000000080bf
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 0, y: 0, z: 0}
+    m_Extent: {x: 2, y: 2, z: 0}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+  m_MeshLodInfo:
+    serializedVersion: 2
+    m_LodSelectionCurve:
+      serializedVersion: 1
+      m_LodSlope: 0
+      m_LodBias: 0
+    m_NumLevels: 1
+    m_SubMeshes:
+    - serializedVersion: 2
+      m_Levels:
+      - serializedVersion: 1
+        m_IndexStart: 0
+        m_IndexCount: 0
 --- !u!1 &542741943
 GameObject:
   m_ObjectHideFlags: 0
@@ -3918,8 +3924,8 @@ GameObject:
   - component: {fileID: 712901697}
   - component: {fileID: 712901701}
   - component: {fileID: 712901700}
-  - component: {fileID: 712901699}
   - component: {fileID: 712901698}
+  - component: {fileID: 712901702}
   m_Layer: 0
   m_Name: Lantern (4)
   m_TagString: Untagged
@@ -3960,22 +3966,6 @@ MonoBehaviour:
   spinSpeed: -14
   swayAmount: -0.2
   maxRise: 3
---- !u!114 &712901699
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 712901696}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &712901700
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -4001,7 +3991,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -4033,6 +4023,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 712901696}
   m_Mesh: {fileID: 0}
+--- !u!114 &712901702
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 712901696}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &719198018
 GameObject:
   m_ObjectHideFlags: 0
@@ -9294,8 +9302,8 @@ GameObject:
   - component: {fileID: 784609615}
   - component: {fileID: 784609618}
   - component: {fileID: 784609617}
-  - component: {fileID: 784609616}
   - component: {fileID: 784609619}
+  - component: {fileID: 784609620}
   m_Layer: 0
   m_Name: Lantern
   m_TagString: Untagged
@@ -9320,22 +9328,6 @@ Transform:
   - {fileID: 68961644}
   m_Father: {fileID: 1171030826}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
---- !u!114 &784609616
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 784609614}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &784609617
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -9361,7 +9353,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -9409,6 +9401,24 @@ MonoBehaviour:
   spinSpeed: 20
   swayAmount: 0.2
   maxRise: 5
+--- !u!114 &784609620
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 784609614}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &829569784
 GameObject:
   m_ObjectHideFlags: 0
@@ -9867,8 +9877,8 @@ GameObject:
   - component: {fileID: 879459814}
   - component: {fileID: 879459818}
   - component: {fileID: 879459817}
-  - component: {fileID: 879459816}
   - component: {fileID: 879459815}
+  - component: {fileID: 879459819}
   m_Layer: 0
   m_Name: Lantern (2)
   m_TagString: Untagged
@@ -9909,22 +9919,6 @@ MonoBehaviour:
   spinSpeed: -10
   swayAmount: -0.15
   maxRise: 3
---- !u!114 &879459816
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 879459813}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &879459817
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -9950,7 +9944,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -9982,6 +9976,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 879459813}
   m_Mesh: {fileID: 0}
+--- !u!114 &879459819
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 879459813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &880172499
 GameObject:
   m_ObjectHideFlags: 0
@@ -14829,8 +14841,8 @@ GameObject:
   - component: {fileID: 898442062}
   - component: {fileID: 898442066}
   - component: {fileID: 898442065}
-  - component: {fileID: 898442064}
   - component: {fileID: 898442063}
+  - component: {fileID: 898442067}
   m_Layer: 0
   m_Name: Lantern (3)
   m_TagString: Untagged
@@ -14871,22 +14883,6 @@ MonoBehaviour:
   spinSpeed: 15
   swayAmount: 0.2
   maxRise: 3
---- !u!114 &898442064
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 898442061}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &898442065
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -14912,7 +14908,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -14944,6 +14940,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 898442061}
   m_Mesh: {fileID: 0}
+--- !u!114 &898442067
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 898442061}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &915160044
 GameObject:
   m_ObjectHideFlags: 0
@@ -15650,8 +15664,8 @@ GameObject:
   - component: {fileID: 1003803725}
   - component: {fileID: 1003803729}
   - component: {fileID: 1003803728}
-  - component: {fileID: 1003803727}
   - component: {fileID: 1003803726}
+  - component: {fileID: 1003803730}
   m_Layer: 0
   m_Name: Lantern
   m_TagString: Untagged
@@ -15692,22 +15706,6 @@ MonoBehaviour:
   spinSpeed: 30
   swayAmount: 0.15
   maxRise: 4
---- !u!114 &1003803727
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1003803724}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &1003803728
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -15733,7 +15731,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15765,6 +15763,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1003803724}
   m_Mesh: {fileID: 0}
+--- !u!114 &1003803730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1003803724}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &1028923496
 GameObject:
   m_ObjectHideFlags: 0
@@ -15776,8 +15792,8 @@ GameObject:
   - component: {fileID: 1028923497}
   - component: {fileID: 1028923501}
   - component: {fileID: 1028923500}
-  - component: {fileID: 1028923499}
   - component: {fileID: 1028923498}
+  - component: {fileID: 1028923502}
   m_Layer: 0
   m_Name: Lantern
   m_TagString: Untagged
@@ -15818,22 +15834,6 @@ MonoBehaviour:
   spinSpeed: -15
   swayAmount: -0.2
   maxRise: 6
---- !u!114 &1028923499
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1028923496}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &1028923500
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -15859,7 +15859,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -15891,6 +15891,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1028923496}
   m_Mesh: {fileID: 0}
+--- !u!114 &1028923502
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1028923496}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &1042674025
 GameObject:
   m_ObjectHideFlags: 0
@@ -16080,8 +16098,8 @@ GameObject:
   - component: {fileID: 1097920604}
   - component: {fileID: 1097920608}
   - component: {fileID: 1097920607}
-  - component: {fileID: 1097920606}
   - component: {fileID: 1097920605}
+  - component: {fileID: 1097920609}
   m_Layer: 0
   m_Name: Lantern
   m_TagString: Untagged
@@ -16122,22 +16140,6 @@ MonoBehaviour:
   spinSpeed: 35
   swayAmount: 0.3
   maxRise: 6
---- !u!114 &1097920606
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1097920603}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &1097920607
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -16163,7 +16165,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -16195,6 +16197,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1097920603}
   m_Mesh: {fileID: 0}
+--- !u!114 &1097920609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1097920603}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &1103612993
 GameObject:
   m_ObjectHideFlags: 0
@@ -17616,7 +17636,7 @@ MeshFilter:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1361340572}
-  m_Mesh: {fileID: 194777722}
+  m_Mesh: {fileID: 531949134}
 --- !u!4 &1361340576
 Transform:
   m_ObjectHideFlags: 0
@@ -17643,8 +17663,8 @@ GameObject:
   - component: {fileID: 1363828973}
   - component: {fileID: 1363828977}
   - component: {fileID: 1363828976}
-  - component: {fileID: 1363828975}
   - component: {fileID: 1363828974}
+  - component: {fileID: 1363828978}
   m_Layer: 0
   m_Name: Lantern
   m_TagString: Untagged
@@ -17685,22 +17705,6 @@ MonoBehaviour:
   spinSpeed: 25
   swayAmount: -0.3
   maxRise: 6
---- !u!114 &1363828975
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1363828972}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &1363828976
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -17726,7 +17730,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -17758,6 +17762,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1363828972}
   m_Mesh: {fileID: 0}
+--- !u!114 &1363828978
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1363828972}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &1370537334
 GameObject:
   m_ObjectHideFlags: 0
@@ -18060,8 +18082,8 @@ GameObject:
   - component: {fileID: 1387062158}
   - component: {fileID: 1387062162}
   - component: {fileID: 1387062161}
-  - component: {fileID: 1387062160}
   - component: {fileID: 1387062159}
+  - component: {fileID: 1387062163}
   m_Layer: 0
   m_Name: Lantern
   m_TagString: Untagged
@@ -18102,22 +18124,6 @@ MonoBehaviour:
   spinSpeed: 10
   swayAmount: -0.1
   maxRise: 4
---- !u!114 &1387062160
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1387062157}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &1387062161
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -18143,7 +18149,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -18175,6 +18181,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1387062157}
   m_Mesh: {fileID: 0}
+--- !u!114 &1387062163
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1387062157}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1001 &1393095480
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -30476,10 +30500,26 @@ PrefabInstance:
       propertyPath: m_LocalRotation.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 2331786, guid: feaee6661c9f6b74ca58f5bd83095947, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 81998b18671335f4fb1472ba1b0211e4, type: 2}
     - target: {fileID: 2339254, guid: feaee6661c9f6b74ca58f5bd83095947, type: 3}
       propertyPath: 'm_Materials.Array.data[0]'
       value: 
       objectReference: {fileID: 2100000, guid: 8c17686ae40289844950d9bf5b8a7666, type: 2}
+    - target: {fileID: 2339254, guid: feaee6661c9f6b74ca58f5bd83095947, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: e5ac25f120056e046ad27fb8f7c274f1, type: 2}
+    - target: {fileID: 2344444, guid: feaee6661c9f6b74ca58f5bd83095947, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 81998b18671335f4fb1472ba1b0211e4, type: 2}
+    - target: {fileID: 2344444, guid: feaee6661c9f6b74ca58f5bd83095947, type: 3}
+      propertyPath: 'm_Materials.Array.data[1]'
+      value: 
+      objectReference: {fileID: 2100000, guid: 306c25474eb96ee47806b627b5e7d3ad, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -31342,8 +31382,8 @@ GameObject:
   - component: {fileID: 1957535751}
   - component: {fileID: 1957535755}
   - component: {fileID: 1957535754}
-  - component: {fileID: 1957535753}
   - component: {fileID: 1957535752}
+  - component: {fileID: 1957535756}
   m_Layer: 0
   m_Name: Lantern
   m_TagString: Untagged
@@ -31384,22 +31424,6 @@ MonoBehaviour:
   spinSpeed: -20
   swayAmount: -0.25
   maxRise: 5
---- !u!114 &1957535753
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1957535750}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &1957535754
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -31425,7 +31449,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -31457,6 +31481,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1957535750}
   m_Mesh: {fileID: 0}
+--- !u!114 &1957535756
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1957535750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &1964413449
 GameObject:
   m_ObjectHideFlags: 0
@@ -31947,8 +31989,8 @@ GameObject:
   - component: {fileID: 2021608584}
   - component: {fileID: 2021608588}
   - component: {fileID: 2021608587}
-  - component: {fileID: 2021608586}
   - component: {fileID: 2021608585}
+  - component: {fileID: 2021608589}
   m_Layer: 0
   m_Name: Lantern
   m_TagString: Untagged
@@ -31989,22 +32031,6 @@ MonoBehaviour:
   spinSpeed: -25
   swayAmount: 0.25
   maxRise: 5
---- !u!114 &2021608586
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2021608583}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6225bdebf694c3443b69ba8488876796, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Mid_LanternMesh
-  n: 12
-  bottomRadius: 0.35
-  topRadius: 0.5
-  height: 1
 --- !u!23 &2021608587
 MeshRenderer:
   m_ObjectHideFlags: 0
@@ -32030,7 +32056,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 8db7c9182a8c3d7468d39adf87c6a6fe, type: 2}
+  - {fileID: 2100000, guid: a375b46f1206aab43abe4a6c03398a1c, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -32062,6 +32088,24 @@ MeshFilter:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 2021608583}
   m_Mesh: {fileID: 0}
+--- !u!114 &2021608589
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2021608583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ee8a9def24c4a7545a8d95fb66ed244f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Final_LanternMesh
+  n: 24
+  rings: 8
+  bottomRadius: 0.3
+  topRadius: 0.45
+  bulge: 0.03
+  height: 1
 --- !u!1 &2030708576
 GameObject:
   m_ObjectHideFlags: 0
