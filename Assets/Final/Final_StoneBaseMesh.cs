@@ -90,5 +90,10 @@ public class Final_StoneBaseMesh : MonoBehaviour
         mesh.RecalculateTangents();       // Normal Map용
         mesh.RecalculateBounds();
         GetComponent<MeshFilter>().mesh = mesh;
+
+        // 걸어서 올라설 수 있도록 같은 메시로 충돌체를 만듦 (없으면 자동으로 붙임)
+        MeshCollider col = GetComponent<MeshCollider>();
+        if (col == null) col = gameObject.AddComponent<MeshCollider>();
+        col.sharedMesh = mesh;
     }
 }
