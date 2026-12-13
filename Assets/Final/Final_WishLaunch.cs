@@ -114,10 +114,8 @@ public class Final_WishLaunch : MonoBehaviour
         w.flames = flames.ToArray();
         l.position = w.ground;
         l.rotation = Quaternion.Euler(0, Random.Range(0f, 360f), 0);
-        // 이름표 (L 키): 접힌 풍등이 처음 놓였을 때 하나에만
-        if (!labeled)
+        // 이름표 (L 키): 거치대 앞에 놓인 접힌 풍등에 붙임 (날아갈 때 떼고, 새 접힌 풍등에 다시 붙임)
         {
-            labeled = true;
             Final_LabelUtil.Add(l.gameObject, "[중간] ① 반복문 메시: 둥근 풍등", new Vector3(0, 1.3f, 0));
             Final_LabelUtil.Add(l.gameObject, "[기말] ⑤ 조명 1: 아래가 밝은 한지 풍등 셰이더", new Vector3(0, 1.75f, 0));
             Final_LabelUtil.Add(l.gameObject, "[중간] ④ 변환: 풍등 상승·회전, 소원패 매달기(부모-자식)", new Vector3(0, 2.2f, 0));
@@ -163,6 +161,7 @@ public class Final_WishLaunch : MonoBehaviour
         if (h == null) return;
 
         Wish w = waiting; waiting = null;
+        foreach (FinalLabel fl in w.lantern.GetComponents<FinalLabel>()) Destroy(fl);   // 날아가는 풍등에서는 이름표를 뗌
         w.launched = true; w.hook = h; w.tablet = h.tablet; h.tablet = null; h.refill = 5f;
         // 소원패 바로 앞, 풍등 바닥이 고리 높이쯤 오는 자리
         w.near = h.pos + rack.TransformDirection(new Vector3(0, 0.05f, -0.6f));

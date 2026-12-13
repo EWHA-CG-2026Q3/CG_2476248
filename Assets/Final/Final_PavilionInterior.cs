@@ -67,7 +67,7 @@ public class Final_PavilionInterior : MonoBehaviour
         frame.transform.SetParent(transform, false);
         frame.transform.position = paintingPos;
         if (Application.isPlaying)   // 이름표 (L 키)
-            Final_LabelUtil.Add(frame, "[추가] ② 래스터화: 래스터라이저로 그린 소원 그림", new Vector3(0, paintingSize * 0.5f + 0.25f, -0.1f));
+            Final_LabelUtil.Add(frame, "[중간] 추가 요소: ② 래스터화로 그린 소원 그림 액자", new Vector3(0, paintingSize * 0.5f + 0.25f, -0.1f));
 
         DrawPainting();
         Material pm = Lit(Color.white, 0.2f);
